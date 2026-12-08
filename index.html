@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Bagaimana Stigma Melumpuhkan Pengendalian HIV?</title>
+<meta name="claude:search" content="Infografis scrollytelling dalam bahasa Indonesia tentang bagaimana stigma melemahkan pengendalian HIV. Gulir halaman untuk memunculkan kotak demi kotak dari kiri ke kanan: sumber stigma, dampak pada individu, lima tahap layanan, dan akibatnya. Tampilan biru tua dan merah, mirip infografis kesehatan masyarakat.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b2a4a;--red:#d9001b;--pink:#fde4e6;--slate:#e8ecf3;--amber:#f5a000;--ink:#1b2a4a;--mute:#5b6784;--bg:#fff;--card:#e8ecf3;--cardtxt:#1b2a4a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1626;--ink:#f1f4fa;--mute:#9aa6c2;--card:#22304f;--cardtxt:#f1f4fa;--pink:#3a2030}}
+:root[data-theme="dark"]{--bg:#0f1626;--ink:#f1f4fa;--mute:#9aa6c2;--card:#22304f;--cardtxt:#f1f4fa;--pink:#3a2030}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+#track{height:calc(100vh + 3 * 70vh);position:relative}
+#stage{position:sticky;top:0;height:100vh;overflow:hidden}
+#fit{width:1500px;justify-content:center;padding:24px 36px;display:flex;flex-direction:column;gap:2vh;transform-origin:0 0;transition:transform .8s cubic-bezier(.3,.7,.2,1)}
+h1{margin:0;font-size:43.2px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.flow{flex:1;min-height:0;display:grid;grid-template-columns:1.05fr 28px .8fr 28px 1.6fr 28px .9fr;align-items:stretch}
+.col{display:flex;flex-direction:column;gap:1.2vh;min-height:0;opacity:0;transform:translateX(-36px);transition:opacity .6s,transform .6s}
+.col.on{opacity:1;transform:none}
+.col h2{margin:0 0 .6vh;font-size:12.6px;font-weight:800;letter-spacing:.08em;color:var(--mute)}
+#c3 h2{color:var(--red)}#c4 h2{color:var(--red)}
+.arr{align-self:center;justify-self:center;font-size:34px;color:var(--mute);opacity:0;transform:translateX(-12px);transition:.5s}
+.arr.on{opacity:1;transform:none}
+.src{flex:1;display:flex;align-items:center;gap:10px;padding:0 12px;background:var(--card);color:var(--cardtxt);border-radius:10px;font-weight:600;font-size:13.8px;}
+.src i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px}
+.src.last i{background:var(--red)}
+.ind{flex:1;background:var(--navy);color:#fff;border-radius:12px;padding:3vh 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1vh;font-weight:800;font-size:15.6px}
+.ind .dn{color:#9fb0d6;font-size:14px;line-height:1}
+.ind .hid{color:var(--amber)}
+.big{font-size:52.8px;color:var(--amber);font-weight:800;margin-top:2vh;line-height:1}
+.ind small{font-weight:400;color:#cfd8ee;font-size:12.0px}
+.stg{flex:1;display:grid;grid-template-columns:38.4px 1fr 1.4fr auto;gap:12px;align-items:center;padding:0 14px;background:var(--pink);border-radius:12px;}
+.num{width:38.4px;height:38.4px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;display:grid;place-items:center}
+.stg b{font-size:13.8px}
+.stg p{margin:0;font-size:11.4px;color:var(--mute);line-height:1.35}
+.pill{background:var(--red);color:#fff;font-weight:800;font-size:11.4px;padding:6px 12px;border-radius:99px;white-space:nowrap}
+.res{flex:1;border-radius:12px;padding:0 14px;display:flex;align-items:center;gap:10px;font-weight:800;font-size:13.2px;background:var(--red);color:#fff;}
+.res.d{background:var(--navy)}
+.res span{font-size:22px}
+#hint{position:absolute;right:36px;bottom:calc(10px + env(safe-area-inset-bottom,0px));font-size:12px;color:var(--mute);transition:opacity .4s}
+#dots{position:absolute;left:36.0px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:6px}
+#dots b{width:22px;height:4px;border-radius:2px;background:var(--mute);opacity:.3;transition:.3s}
+#dots b.on{background:var(--red);opacity:1}
+@media (prefers-reduced-motion:reduce){.col,.arr,.src,.stg,.res{transition:none!important}}
+
+/* ukuran kotak ringkas, font & ikon lebih besar */
+h1{font-size:44px}
+.flow{flex:none;align-items:start;grid-template-columns:1.1fr 24px .75fr 24px 2fr 24px .85fr}
+.col h2{font-size:17px}
+.src{flex:none;height:60px;font-size:18px;gap:12px;padding:0 12px}
+.src i{width:42px;height:42px;font-size:21px}
+.ind{flex:none;font-size:21px;padding:22px 16px;gap:8px}
+.ind .dn{font-size:18px}
+.big{font-size:66px;margin-top:12px}
+.ind small{font-size:16px}
+.stg{flex:none;height:84px;grid-template-columns:50px .8fr 1.6fr auto;gap:14px;padding:0 14px}
+.num{width:50px;height:50px;font-size:24px}
+.stg b{font-size:19px}
+.stg p{font-size:14px}
+.pill{font-size:14px;padding:7px 13px}
+.res{flex:none;height:76px;font-size:18px;gap:12px}
+.res span{font-size:32px;min-width:36px;text-align:center}
+.arr{font-size:38px}
+
+/* tema modern: permukaan putih lembut, aksen indigo-violet dan koral */
+:root{--bg:#f3f4fb;--surface:#ffffff;--line:#e2e5f3;--ink:#14183a;--mute:#626889;--accent:#6b5cff;--accent2:#a78bfa;--hot:#ff4d6d;--hot2:#ff8a5b;--hotText:#d61f45;--gold:#ffc65c;--shadow:0 10px 24px -14px rgba(40,40,130,.45)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0e1f;--surface:#151b36;--line:#283056;--ink:#eef0ff;--mute:#a0a8cf;--hotText:#ff8fa3;--shadow:0 10px 24px -14px rgba(0,0,0,.8)}}
+:root[data-theme="dark"]{--bg:#0a0e1f;--surface:#151b36;--line:#283056;--ink:#eef0ff;--mute:#a0a8cf;--hotText:#ff8fa3;--shadow:0 10px 24px -14px rgba(0,0,0,.8)}
+body{background:radial-gradient(1200px 600px at 85% -10%,rgba(107,92,255,.14),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(255,77,109,.10),transparent 60%),var(--bg)}
+h1{color:var(--ink)}
+.col h2{color:var(--mute)}#c3 h2,#c4 h2{color:var(--hotText)}
+.arr{color:var(--accent)}
+.src{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.src i{background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:12px}
+.src.last i{background:linear-gradient(135deg,var(--hot),var(--hot2))}
+.ind{background:linear-gradient(160deg,#1a1d57 0%,#3a2fa6 58%,#6b5cff 100%);border-radius:24px;box-shadow:0 18px 36px -18px rgba(70,50,200,.7)}
+.ind .dn{color:#b9b2ff}.ind .hid{color:var(--gold)}.big{color:var(--gold)}.ind small{color:#dcd9ff}
+.stg{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.stg b{color:var(--ink)}.stg p{color:var(--mute)}
+.num{background:linear-gradient(135deg,var(--hot),var(--hot2));border-radius:14px}
+.pill{background:rgba(255,77,109,.12);color:var(--hotText);border:1px solid rgba(255,77,109,.32)}
+.res{background:linear-gradient(135deg,var(--hot),var(--hot2));border-radius:16px;box-shadow:0 14px 28px -16px rgba(255,77,109,.8)}
+.res.d{background:linear-gradient(135deg,#1a1d57,#4a3dd0);box-shadow:0 14px 28px -16px rgba(70,50,200,.8)}
+.res span{width:46px;height:46px;min-width:46px;border-radius:13px;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:24px}
+#dots b.on{background:var(--accent)}
+.note{margin:8px 0 0;font-size:12px;color:var(--mute)}
+.by{margin:-2px 0 0;font-size:12px;font-weight:400;color:var(--mute)}
+</style>
+</head>
+<body>
+<div id="track">
+<div id="stage">
+<div id="fit">
+<h1>Bagaimana Stigma Melumpuhkan Pengendalian HIV?</h1>
+<div class="flow">
+ <section class="col" id="c1" data-s="0">
+  <h2>SUMBER STIGMA</h2>
+  <div class="src"><i>⌂</i>Keluarga &amp; masyarakat</div>
+  <div class="src"><i>✚</i>Fasilitas kesehatan</div>
+  <div class="src"><i>▣</i>Tempat kerja &amp; sekolah</div>
+  <div class="src"><i>⚖</i>Hukum &amp; razia</div>
+  <div class="src"><i>▤</i>Media</div>
+  <div class="src last"><i>☹</i>Diri sendiri</div>
+ </section>
+ <div class="arr" data-s="1">❯</div>
+ <section class="col" id="c2" data-s="1">
+  <h2>PADA INDIVIDU</h2>
+  <div class="ind">
+   <div>Takut</div><div class="dn">↓</div>
+   <div>Malu, stigma diri</div><div class="dn">↓</div>
+   <div>Menyembunyikan status</div><div class="dn">↓</div>
+   <div class="hid">Menghindari layanan</div>
+   <div class="big"><span id="cnt">0</span>%</div>
+   <small>ODHIV menyembunyikan statusnya</small>
+  </div>
+ </section>
+ <div class="arr" data-s="2">❯</div>
+ <section class="col" id="c3" data-s="2">
+  <h2>DAMPAK DI SETIAP TAHAP LAYANAN</h2>
+  <div class="stg"><div class="num">1</div><div><b>Pencegahan</b></div><p>Populasi kunci bersembunyi, sulit dijangkau; malu mengambil kondom atau PrEP</p><span class="pill">infeksi baru</span></div>
+  <div class="stg"><div class="num">2</div><div><b>Tes</b></div><p>Tidak mau tes, atau baru tes setelah sakit berat</p><span class="pill">95 ke-1</span></div>
+  <div class="stg"><div class="num">3</div><div><b>Mulai ARV</b></div><p>Tidak kembali setelah positif, takut bertemu petugas baru</p><span class="pill">95 ke-2</span></div>
+  <div class="stg"><div class="num">4</div><div><b>Bertahan berobat</b></div><p>Obat disembunyikan, tidak mengambil obat, putus obat (LFU)</p><span class="pill">95 ke-2</span></div>
+  <div class="stg"><div class="num">5</div><div><b>Tersupresi</b></div><p>Minum obat tidak teratur, menghindari tes viral load</p><span class="pill">95 ke-3</span></div>
+  <p class="note">Sumber: Bahan presentasi dr. Hanif Rahman, Yayasan Kasih Suwitno</p>
+ <p class="by">Data Visual Interaktif: Dieqy Hasbi Widhana</p>
+ </section>
+ <div class="arr" data-s="3">❯</div>
+ <section class="col" id="c4" data-s="3">
+  <h2>AKIBATNYA</h2>
+  <div class="res"><span>✹</span>Infeksi baru terus terjadi</div>
+  <div class="res"><span>♥</span>Lebih banyak AIDS &amp; kematian</div>
+  <div class="res d"><span>◌</span>Data buta, program salah sasaran</div>
+  <div class="res d"><span>Rp</span>Biaya perawatan membengkak</div>
+ </section>
+</div>
+</div>
+<div id="dots"></div>
+<div id="hint">Gulir ke bawah ↓</div>
+</div>
+</div>
+<script>
+(function(){
+var N=4,els=[].slice.call(document.querySelectorAll('[data-s]')),dots=document.getElementById('dots'),hint=document.getElementById('hint'),cnt=document.getElementById('cnt'),counted=false;
+for(var i=0;i<N;i++)dots.appendChild(document.createElement('b'));
+function count(){if(counted)return;counted=true;var t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/1400);cnt.textContent=(81.6*p).toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(f)})(t0)}
+function show(step){
+ els.forEach(function(e){e.classList.toggle('on',+e.dataset.s<=step)});
+ [].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i<=step)});
+ hint.style.opacity=step>=N-1?0:1;
+ if(step>=1)count();
+}
+var fit=document.getElementById('fit');
+function layout(){
+ var sc=Math.max(.5,Math.min(1,innerWidth/1500));
+ fit.style.height=(innerHeight/sc)+'px';
+ var on=fit.querySelectorAll('.col.on'),shift=0;
+ if(on.length){var l=on[on.length-1];shift=Math.max(0,(l.offsetLeft+l.offsetWidth+36)*sc-innerWidth);}
+ fit.style.transform='translateX('+(-shift)+'px) scale('+sc+')';
+}
+var cur=0;
+function onScroll(){
+ var tr=document.getElementById('track'),r=tr.getBoundingClientRect(),max=tr.offsetHeight-innerHeight;
+ var p=Math.min(1,Math.max(0,-r.top/max));
+ cur=Math.round(p*(N-1));
+ show(cur);layout();
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+onScroll();
+})();
+</script>
+</body>
+</html>
